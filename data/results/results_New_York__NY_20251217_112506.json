@@ -1,0 +1,1669 @@
+{
+  "location": "New York, NY",
+  "timestamp": "2025-12-17T11:25:06.056021",
+  "results": {
+    "trends": [
+      {
+        "product": "business",
+        "trend_score": 80.0,
+        "trend_category": "Very High",
+        "mention_count": 50,
+        "rating": 4.092,
+        "engagement": 0.0,
+        "source_diversity": 0.25
+      },
+      {
+        "product": "beauty",
+        "trend_score": 48.85,
+        "trend_category": "Very High",
+        "mention_count": 2,
+        "rating": 0.0,
+        "engagement": 360.0,
+        "source_diversity": 0.25
+      },
+      {
+        "product": "coffee",
+        "trend_score": 32.31,
+        "trend_category": "High",
+        "mention_count": 1,
+        "rating": 0.0,
+        "engagement": 232.0,
+        "source_diversity": 0.25
+      },
+      {
+        "product": "fitness",
+        "trend_score": 31.81,
+        "trend_category": "Medium",
+        "mention_count": 1,
+        "rating": 0.0,
+        "engagement": 178.0,
+        "source_diversity": 0.25
+      },
+      {
+        "product": "services",
+        "trend_score": 31.23,
+        "trend_category": "Medium",
+        "mention_count": 1,
+        "rating": 0.0,
+        "engagement": 200.0,
+        "source_diversity": 0.25
+      },
+      {
+        "product": "auto",
+        "trend_score": 27.68,
+        "trend_category": "Low",
+        "mention_count": 1,
+        "rating": 0.0,
+        "engagement": 111.0,
+        "source_diversity": 0.25
+      },
+      {
+        "product": "food",
+        "trend_score": 26.27,
+        "trend_category": "Low",
+        "mention_count": 1,
+        "rating": 0.0,
+        "engagement": 57.0,
+        "source_diversity": 0.25
+      }
+    ],
+    "prices": {
+      "business": {
+        "summary": {
+          "count": 6,
+          "mean": 298.5,
+          "median": 297.5,
+          "min": 121.0,
+          "max": 487.0,
+          "std": 149.39578307301716,
+          "q1": 177.75,
+          "q3": 412.0,
+          "iqr": 234.25,
+          "price_range": 366.0,
+          "price_variation": 50.04883855042451
+        },
+        "price_segments": {
+          "segments": [
+            {
+              "segment_id": 1,
+              "mean_price": 171.33333333333334,
+              "min_price": 121.0,
+              "max_price": 234.0,
+              "count": 3,
+              "businesses": [
+                "Business Store 1",
+                "Business Store 2",
+                "Business Store 4"
+              ],
+              "label": "Budget"
+            },
+            {
+              "segment_id": 0,
+              "mean_price": 361.0,
+              "min_price": 361.0,
+              "max_price": 361.0,
+              "count": 1,
+              "businesses": [
+                "Business Store 5"
+              ],
+              "label": "Mid-Range"
+            },
+            {
+              "segment_id": 2,
+              "mean_price": 458.0,
+              "min_price": 429.0,
+              "max_price": 487.0,
+              "count": 2,
+              "businesses": [
+                "Business Store 0",
+                "Business Store 3"
+              ],
+              "label": "Premium"
+            }
+          ],
+          "cluster_centers": [
+            361.0,
+            171.33333333333334,
+            458.0
+          ]
+        },
+        "competitor_analysis": {
+          "competitor_count": 6,
+          "source_comparison": {
+            "simulated": {
+              "count": 6,
+              "mean": 298.5,
+              "min": 121.0,
+              "max": 487.0
+            }
+          },
+          "rating_price_correlation": -0.5370905291723251,
+          "best_value": [
+            {
+              "business_name": "Business Store 1",
+              "price": 121,
+              "rating": 3.6,
+              "value_score": 0.02975206611570248
+            },
+            {
+              "business_name": "Business Store 4",
+              "price": 159,
+              "rating": 3.2,
+              "value_score": 0.020125786163522015
+            },
+            {
+              "business_name": "Business Store 2",
+              "price": 234,
+              "rating": 3.7,
+              "value_score": 0.01581196581196581
+            }
+          ],
+          "market_positioning": {
+            "average_market_price": 298.5,
+            "price_volatility": 136.37906730873328,
+            "coefficient_of_variation": 0.45688129751669443
+          }
+        },
+        "price_recommendations": [
+          {
+            "type": "price_positioning",
+            "title": "Consider Competitive Pricing",
+            "description": "Prices vary significantly ($121.00 - $487.00)",
+            "suggested_price_range": "$180.38 - $414.62",
+            "priority": "Medium"
+          }
+        ]
+      },
+      "beauty": {
+        "summary": {
+          "count": 6,
+          "mean": 317.5,
+          "median": 359.0,
+          "min": 162.0,
+          "max": 461.0,
+          "std": 125.22260179376565,
+          "q1": 210.5,
+          "q3": 392.0,
+          "iqr": 181.5,
+          "price_range": 299.0,
+          "price_variation": 39.440189541343514
+        },
+        "price_segments": {
+          "segments": [
+            {
+              "segment_id": 0,
+              "mean_price": 163.5,
+              "min_price": 162.0,
+              "max_price": 165.0,
+              "count": 2,
+              "businesses": [
+                "Beauty Store 1",
+                "Beauty Store 2"
+              ],
+              "label": "Budget"
+            },
+            {
+              "segment_id": 1,
+              "mean_price": 372.3333333333333,
+              "min_price": 347.0,
+              "max_price": 399.0,
+              "count": 3,
+              "businesses": [
+                "Beauty Store 0",
+                "Beauty Store 3",
+                "Beauty Store 5"
+              ],
+              "label": "Mid-Range"
+            },
+            {
+              "segment_id": 2,
+              "mean_price": 461.0,
+              "min_price": 461.0,
+              "max_price": 461.0,
+              "count": 1,
+              "businesses": [
+                "Beauty Store 4"
+              ],
+              "label": "Premium"
+            }
+          ],
+          "cluster_centers": [
+            163.5,
+            372.3333333333333,
+            461.0
+          ]
+        },
+        "competitor_analysis": {
+          "competitor_count": 6,
+          "source_comparison": {
+            "simulated": {
+              "count": 6,
+              "mean": 317.5,
+              "min": 162.0,
+              "max": 461.0
+            }
+          },
+          "rating_price_correlation": 0.08593681084043912,
+          "best_value": [
+            {
+              "business_name": "Beauty Store 2",
+              "price": 165,
+              "rating": 3.8,
+              "value_score": 0.02303030303030303
+            },
+            {
+              "business_name": "Beauty Store 1",
+              "price": 162,
+              "rating": 3.7,
+              "value_score": 0.022839506172839506
+            },
+            {
+              "business_name": "Beauty Store 3",
+              "price": 347,
+              "rating": 4.6,
+              "value_score": 0.013256484149855906
+            }
+          ],
+          "market_positioning": {
+            "average_market_price": 317.5,
+            "price_volatility": 114.31207285322054,
+            "coefficient_of_variation": 0.3600380247345529
+          }
+        },
+        "price_recommendations": [
+          {
+            "type": "price_positioning",
+            "title": "Consider Competitive Pricing",
+            "description": "Prices vary significantly ($162.00 - $461.00)",
+            "suggested_price_range": "$268.25 - $449.75",
+            "priority": "Medium"
+          }
+        ]
+      },
+      "coffee": {
+        "summary": {
+          "count": 6,
+          "mean": 254.0,
+          "median": 248.5,
+          "min": 64.0,
+          "max": 395.0,
+          "std": 124.37363064572811,
+          "q1": 197.75,
+          "q3": 352.5,
+          "iqr": 154.75,
+          "price_range": 331.0,
+          "price_variation": 48.96599631721579
+        },
+        "price_segments": {
+          "segments": [
+            {
+              "segment_id": 2,
+              "mean_price": 64.0,
+              "min_price": 64.0,
+              "max_price": 64.0,
+              "count": 1,
+              "businesses": [
+                "Coffee Store 3"
+              ],
+              "label": "Budget"
+            },
+            {
+              "segment_id": 0,
+              "mean_price": 228.0,
+              "min_price": 187.0,
+              "max_price": 267.0,
+              "count": 3,
+              "businesses": [
+                "Coffee Store 1",
+                "Coffee Store 2",
+                "Coffee Store 4"
+              ],
+              "label": "Mid-Range"
+            },
+            {
+              "segment_id": 1,
+              "mean_price": 388.0,
+              "min_price": 381.0,
+              "max_price": 395.0,
+              "count": 2,
+              "businesses": [
+                "Coffee Store 0",
+                "Coffee Store 5"
+              ],
+              "label": "Premium"
+            }
+          ],
+          "cluster_centers": [
+            228.0,
+            388.0,
+            64.0
+          ]
+        },
+        "competitor_analysis": {
+          "competitor_count": 6,
+          "source_comparison": {
+            "simulated": {
+              "count": 6,
+              "mean": 254.0,
+              "min": 64.0,
+              "max": 395.0
+            }
+          },
+          "rating_price_correlation": 0.022105372862866148,
+          "best_value": [
+            {
+              "business_name": "Coffee Store 3",
+              "price": 64,
+              "rating": 4.7,
+              "value_score": 0.0734375
+            },
+            {
+              "business_name": "Coffee Store 1",
+              "price": 187,
+              "rating": 4.3,
+              "value_score": 0.022994652406417113
+            },
+            {
+              "business_name": "Coffee Store 2",
+              "price": 230,
+              "rating": 4.1,
+              "value_score": 0.017826086956521738
+            }
+          ],
+          "market_positioning": {
+            "average_market_price": 254.0,
+            "price_volatility": 113.53707177246851,
+            "coefficient_of_variation": 0.4469963455608996
+          }
+        },
+        "price_recommendations": [
+          {
+            "type": "price_positioning",
+            "title": "Consider Competitive Pricing",
+            "description": "Prices vary significantly ($64.00 - $395.00)",
+            "suggested_price_range": "$171.12 - $325.88",
+            "priority": "Medium"
+          }
+        ]
+      }
+    },
+    "sentiment": {
+      "total_texts_analyzed": 50,
+      "overall_sentiment_score": 0.3127466,
+      "sentiment_distribution": {
+        "very_positive": 15,
+        "positive": 28,
+        "neutral": 0,
+        "negative": 4,
+        "very_negative": 3
+      },
+      "aspect_sentiments": [
+        {
+          "aspect": "service",
+          "mention_count": 15,
+          "average_sentiment": 0.31907800000000003,
+          "sentiment_category": "Positive"
+        },
+        {
+          "aspect": "quality",
+          "mention_count": 9,
+          "average_sentiment": 0.15431999999999998,
+          "sentiment_category": "Positive"
+        },
+        {
+          "aspect": "location",
+          "mention_count": 7,
+          "average_sentiment": 0.59712,
+          "sentiment_category": "Very Positive"
+        },
+        {
+          "aspect": "ambience",
+          "mention_count": 3,
+          "average_sentiment": 0.39476,
+          "sentiment_category": "Positive"
+        },
+        {
+          "aspect": "price",
+          "mention_count": 3,
+          "average_sentiment": 0.20064,
+          "sentiment_category": "Positive"
+        }
+      ],
+      "sentiment_trend": {
+        "trend": "Not Implemented",
+        "confidence": 0
+      },
+      "key_insights": [],
+      "recommendations": [],
+      "detailed_analysis": [
+        {
+          "text_id": 0,
+          "text_preview": "Food quality was average, could improve.",
+          "sentiment_scores": {
+            "vader_compound": 0.4404,
+            "textblob_polarity": -0.15,
+            "textblob_subjectivity": 0.39999999999999997,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.13116
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.13116
+          },
+          "aspects": [
+            "quality"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.010272",
+          "rating": 4
+        },
+        {
+          "text_id": 1,
+          "text_preview": "Best shop in this area! Loved it.",
+          "sentiment_scores": {
+            "vader_compound": 0.8553,
+            "textblob_polarity": 0.85,
+            "textblob_subjectivity": 0.55,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.59712
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.59712
+          },
+          "aspects": [
+            "location"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.011248",
+          "rating": 1
+        },
+        {
+          "text_id": 2,
+          "text_preview": "Great service and very friendly staff!",
+          "sentiment_scores": {
+            "vader_compound": 0.8353,
+            "textblob_polarity": 0.7046875,
+            "textblob_subjectivity": 0.7,
+            "bert_score": 0,
+            "custom_adjustment": 0.13,
+            "compound": 0.55852625
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.55852625
+          },
+          "aspects": [
+            "service"
+          ],
+          "key_phrases": [
+            "Great service and very friendly staff!"
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.012224",
+          "rating": 4
+        },
+        {
+          "text_id": 3,
+          "text_preview": "Loved the ambience and the quick service.",
+          "sentiment_scores": {
+            "vader_compound": 0.5994,
+            "textblob_polarity": 0.5166666666666666,
+            "textblob_subjectivity": 0.65,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.39476
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.39476
+          },
+          "aspects": [
+            "service",
+            "ambience"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.012224",
+          "rating": 2
+        },
+        {
+          "text_id": 4,
+          "text_preview": "Terrible experience. Not recommended.",
+          "sentiment_scores": {
+            "vader_compound": -0.5707,
+            "textblob_polarity": -1.0,
+            "textblob_subjectivity": 1.0,
+            "bert_score": 0,
+            "custom_adjustment": -0.020000000000000018,
+            "compound": -0.53028
+          },
+          "overall_sentiment": {
+            "category": "Very Negative",
+            "emoji": "\ud83d\ude20",
+            "score": -0.53028
+          },
+          "aspects": [],
+          "key_phrases": [
+            "Terrible experience.",
+            "Not recommended."
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.013202",
+          "rating": 2
+        },
+        {
+          "text_id": 5,
+          "text_preview": "The place was clean and comfortable. Highly recommend.",
+          "sentiment_scores": {
+            "vader_compound": 0.8313,
+            "textblob_polarity": 0.30888888888888894,
+            "textblob_subjectivity": 0.68,
+            "bert_score": 0,
+            "custom_adjustment": 0.1,
+            "compound": 0.4351866666666667
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.4351866666666667
+          },
+          "aspects": [],
+          "key_phrases": [
+            "The place was clean and comfortable.",
+            "Highly recommend."
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.013202",
+          "rating": 2
+        },
+        {
+          "text_id": 6,
+          "text_preview": "Great service and very friendly staff!",
+          "sentiment_scores": {
+            "vader_compound": 0.8353,
+            "textblob_polarity": 0.7046875,
+            "textblob_subjectivity": 0.7,
+            "bert_score": 0,
+            "custom_adjustment": 0.13,
+            "compound": 0.55852625
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.55852625
+          },
+          "aspects": [
+            "service"
+          ],
+          "key_phrases": [
+            "Great service and very friendly staff!"
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.014177",
+          "rating": 4
+        },
+        {
+          "text_id": 7,
+          "text_preview": "Customer service was slow. Not satisfied.",
+          "sentiment_scores": {
+            "vader_compound": -0.3252,
+            "textblob_polarity": -0.275,
+            "textblob_subjectivity": 0.7,
+            "bert_score": 0,
+            "custom_adjustment": -0.04000000000000001,
+            "compound": -0.21658
+          },
+          "overall_sentiment": {
+            "category": "Negative",
+            "emoji": "\ud83d\ude1e",
+            "score": -0.21658
+          },
+          "aspects": [
+            "service"
+          ],
+          "key_phrases": [
+            "Customer service was slow."
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.014177",
+          "rating": 2
+        },
+        {
+          "text_id": 8,
+          "text_preview": "Great service and very friendly staff!",
+          "sentiment_scores": {
+            "vader_compound": 0.8353,
+            "textblob_polarity": 0.7046875,
+            "textblob_subjectivity": 0.7,
+            "bert_score": 0,
+            "custom_adjustment": 0.13,
+            "compound": 0.55852625
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.55852625
+          },
+          "aspects": [
+            "service"
+          ],
+          "key_phrases": [
+            "Great service and very friendly staff!"
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.015155",
+          "rating": 4
+        },
+        {
+          "text_id": 9,
+          "text_preview": "Best shop in this area! Loved it.",
+          "sentiment_scores": {
+            "vader_compound": 0.8553,
+            "textblob_polarity": 0.85,
+            "textblob_subjectivity": 0.55,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.59712
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.59712
+          },
+          "aspects": [
+            "location"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.015155",
+          "rating": 4
+        },
+        {
+          "text_id": 10,
+          "text_preview": "Customer service was slow. Not satisfied.",
+          "sentiment_scores": {
+            "vader_compound": -0.3252,
+            "textblob_polarity": -0.275,
+            "textblob_subjectivity": 0.7,
+            "bert_score": 0,
+            "custom_adjustment": -0.04000000000000001,
+            "compound": -0.21658
+          },
+          "overall_sentiment": {
+            "category": "Negative",
+            "emoji": "\ud83d\ude1e",
+            "score": -0.21658
+          },
+          "aspects": [
+            "service"
+          ],
+          "key_phrases": [
+            "Customer service was slow."
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.016131",
+          "rating": 3
+        },
+        {
+          "text_id": 11,
+          "text_preview": "The place was clean and comfortable. Highly recommend.",
+          "sentiment_scores": {
+            "vader_compound": 0.8313,
+            "textblob_polarity": 0.30888888888888894,
+            "textblob_subjectivity": 0.68,
+            "bert_score": 0,
+            "custom_adjustment": 0.1,
+            "compound": 0.4351866666666667
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.4351866666666667
+          },
+          "aspects": [],
+          "key_phrases": [
+            "The place was clean and comfortable.",
+            "Highly recommend."
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.016131",
+          "rating": 5
+        },
+        {
+          "text_id": 12,
+          "text_preview": "Customer service was slow. Not satisfied.",
+          "sentiment_scores": {
+            "vader_compound": -0.3252,
+            "textblob_polarity": -0.275,
+            "textblob_subjectivity": 0.7,
+            "bert_score": 0,
+            "custom_adjustment": -0.04000000000000001,
+            "compound": -0.21658
+          },
+          "overall_sentiment": {
+            "category": "Negative",
+            "emoji": "\ud83d\ude1e",
+            "score": -0.21658
+          },
+          "aspects": [
+            "service"
+          ],
+          "key_phrases": [
+            "Customer service was slow."
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.017108",
+          "rating": 5
+        },
+        {
+          "text_id": 13,
+          "text_preview": "The place was clean and comfortable. Highly recommend.",
+          "sentiment_scores": {
+            "vader_compound": 0.8313,
+            "textblob_polarity": 0.30888888888888894,
+            "textblob_subjectivity": 0.68,
+            "bert_score": 0,
+            "custom_adjustment": 0.1,
+            "compound": 0.4351866666666667
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.4351866666666667
+          },
+          "aspects": [],
+          "key_phrases": [
+            "The place was clean and comfortable.",
+            "Highly recommend."
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.017108",
+          "rating": 4
+        },
+        {
+          "text_id": 14,
+          "text_preview": "The place was clean and comfortable. Highly recommend.",
+          "sentiment_scores": {
+            "vader_compound": 0.8313,
+            "textblob_polarity": 0.30888888888888894,
+            "textblob_subjectivity": 0.68,
+            "bert_score": 0,
+            "custom_adjustment": 0.1,
+            "compound": 0.4351866666666667
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.4351866666666667
+          },
+          "aspects": [],
+          "key_phrases": [
+            "The place was clean and comfortable.",
+            "Highly recommend."
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.018083",
+          "rating": 4
+        },
+        {
+          "text_id": 15,
+          "text_preview": "Great service and very friendly staff!",
+          "sentiment_scores": {
+            "vader_compound": 0.8353,
+            "textblob_polarity": 0.7046875,
+            "textblob_subjectivity": 0.7,
+            "bert_score": 0,
+            "custom_adjustment": 0.13,
+            "compound": 0.55852625
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.55852625
+          },
+          "aspects": [
+            "service"
+          ],
+          "key_phrases": [
+            "Great service and very friendly staff!"
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.018083",
+          "rating": 4
+        },
+        {
+          "text_id": 16,
+          "text_preview": "Great service and very friendly staff!",
+          "sentiment_scores": {
+            "vader_compound": 0.8353,
+            "textblob_polarity": 0.7046875,
+            "textblob_subjectivity": 0.7,
+            "bert_score": 0,
+            "custom_adjustment": 0.13,
+            "compound": 0.55852625
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.55852625
+          },
+          "aspects": [
+            "service"
+          ],
+          "key_phrases": [
+            "Great service and very friendly staff!"
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.019059",
+          "rating": 4
+        },
+        {
+          "text_id": 17,
+          "text_preview": "The place was clean and comfortable. Highly recommend.",
+          "sentiment_scores": {
+            "vader_compound": 0.8313,
+            "textblob_polarity": 0.30888888888888894,
+            "textblob_subjectivity": 0.68,
+            "bert_score": 0,
+            "custom_adjustment": 0.1,
+            "compound": 0.4351866666666667
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.4351866666666667
+          },
+          "aspects": [],
+          "key_phrases": [
+            "The place was clean and comfortable.",
+            "Highly recommend."
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.019059",
+          "rating": 5
+        },
+        {
+          "text_id": 18,
+          "text_preview": "Amazing experience! Will visit again.",
+          "sentiment_scores": {
+            "vader_compound": 0.6239,
+            "textblob_polarity": 0.7500000000000001,
+            "textblob_subjectivity": 0.9,
+            "bert_score": 0,
+            "custom_adjustment": 0.06999999999999999,
+            "compound": 0.48156000000000004
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.48156000000000004
+          },
+          "aspects": [],
+          "key_phrases": [
+            "Amazing experience!"
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.020038",
+          "rating": 2
+        },
+        {
+          "text_id": 19,
+          "text_preview": "Price is a bit high but worth the quality.",
+          "sentiment_scores": {
+            "vader_compound": 0.3291,
+            "textblob_polarity": 0.22999999999999998,
+            "textblob_subjectivity": 0.32,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.20063999999999999
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.20063999999999999
+          },
+          "aspects": [
+            "quality",
+            "price"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.020038",
+          "rating": 2
+        },
+        {
+          "text_id": 20,
+          "text_preview": "The place was clean and comfortable. Highly recommend.",
+          "sentiment_scores": {
+            "vader_compound": 0.8313,
+            "textblob_polarity": 0.30888888888888894,
+            "textblob_subjectivity": 0.68,
+            "bert_score": 0,
+            "custom_adjustment": 0.1,
+            "compound": 0.4351866666666667
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.4351866666666667
+          },
+          "aspects": [],
+          "key_phrases": [
+            "The place was clean and comfortable.",
+            "Highly recommend."
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.021023",
+          "rating": 5
+        },
+        {
+          "text_id": 21,
+          "text_preview": "Fantastic! Five stars.",
+          "sentiment_scores": {
+            "vader_compound": 0.5983,
+            "textblob_polarity": 0.5,
+            "textblob_subjectivity": 0.9,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.38932
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.38932
+          },
+          "aspects": [],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.021023",
+          "rating": 5
+        },
+        {
+          "text_id": 22,
+          "text_preview": "Fantastic! Five stars.",
+          "sentiment_scores": {
+            "vader_compound": 0.5983,
+            "textblob_polarity": 0.5,
+            "textblob_subjectivity": 0.9,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.38932
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.38932
+          },
+          "aspects": [],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.021023",
+          "rating": 3
+        },
+        {
+          "text_id": 23,
+          "text_preview": "Best shop in this area! Loved it.",
+          "sentiment_scores": {
+            "vader_compound": 0.8553,
+            "textblob_polarity": 0.85,
+            "textblob_subjectivity": 0.55,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.59712
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.59712
+          },
+          "aspects": [
+            "location"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.022269",
+          "rating": 1
+        },
+        {
+          "text_id": 24,
+          "text_preview": "Fantastic! Five stars.",
+          "sentiment_scores": {
+            "vader_compound": 0.5983,
+            "textblob_polarity": 0.5,
+            "textblob_subjectivity": 0.9,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.38932
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.38932
+          },
+          "aspects": [],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.022269",
+          "rating": 2
+        },
+        {
+          "text_id": 25,
+          "text_preview": "Great service and very friendly staff!",
+          "sentiment_scores": {
+            "vader_compound": 0.8353,
+            "textblob_polarity": 0.7046875,
+            "textblob_subjectivity": 0.7,
+            "bert_score": 0,
+            "custom_adjustment": 0.13,
+            "compound": 0.55852625
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.55852625
+          },
+          "aspects": [
+            "service"
+          ],
+          "key_phrases": [
+            "Great service and very friendly staff!"
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.023252",
+          "rating": 4
+        },
+        {
+          "text_id": 26,
+          "text_preview": "Best shop in this area! Loved it.",
+          "sentiment_scores": {
+            "vader_compound": 0.8553,
+            "textblob_polarity": 0.85,
+            "textblob_subjectivity": 0.55,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.59712
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.59712
+          },
+          "aspects": [
+            "location"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.024232",
+          "rating": 5
+        },
+        {
+          "text_id": 27,
+          "text_preview": "Terrible experience. Not recommended.",
+          "sentiment_scores": {
+            "vader_compound": -0.5707,
+            "textblob_polarity": -1.0,
+            "textblob_subjectivity": 1.0,
+            "bert_score": 0,
+            "custom_adjustment": -0.020000000000000018,
+            "compound": -0.53028
+          },
+          "overall_sentiment": {
+            "category": "Very Negative",
+            "emoji": "\ud83d\ude20",
+            "score": -0.53028
+          },
+          "aspects": [],
+          "key_phrases": [
+            "Terrible experience.",
+            "Not recommended."
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.024232",
+          "rating": 3
+        },
+        {
+          "text_id": 28,
+          "text_preview": "Best shop in this area! Loved it.",
+          "sentiment_scores": {
+            "vader_compound": 0.8553,
+            "textblob_polarity": 0.85,
+            "textblob_subjectivity": 0.55,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.59712
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.59712
+          },
+          "aspects": [
+            "location"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.025206",
+          "rating": 3
+        },
+        {
+          "text_id": 29,
+          "text_preview": "Food quality was average, could improve.",
+          "sentiment_scores": {
+            "vader_compound": 0.4404,
+            "textblob_polarity": -0.15,
+            "textblob_subjectivity": 0.39999999999999997,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.13116
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.13116
+          },
+          "aspects": [
+            "quality"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.026183",
+          "rating": 5
+        },
+        {
+          "text_id": 30,
+          "text_preview": "Loved the ambience and the quick service.",
+          "sentiment_scores": {
+            "vader_compound": 0.5994,
+            "textblob_polarity": 0.5166666666666666,
+            "textblob_subjectivity": 0.65,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.39476
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.39476
+          },
+          "aspects": [
+            "service",
+            "ambience"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.027160",
+          "rating": 2
+        },
+        {
+          "text_id": 31,
+          "text_preview": "Best shop in this area! Loved it.",
+          "sentiment_scores": {
+            "vader_compound": 0.8553,
+            "textblob_polarity": 0.85,
+            "textblob_subjectivity": 0.55,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.59712
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.59712
+          },
+          "aspects": [
+            "location"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.027160",
+          "rating": 4
+        },
+        {
+          "text_id": 32,
+          "text_preview": "Terrible experience. Not recommended.",
+          "sentiment_scores": {
+            "vader_compound": -0.5707,
+            "textblob_polarity": -1.0,
+            "textblob_subjectivity": 1.0,
+            "bert_score": 0,
+            "custom_adjustment": -0.020000000000000018,
+            "compound": -0.53028
+          },
+          "overall_sentiment": {
+            "category": "Very Negative",
+            "emoji": "\ud83d\ude20",
+            "score": -0.53028
+          },
+          "aspects": [],
+          "key_phrases": [
+            "Terrible experience.",
+            "Not recommended."
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.027160",
+          "rating": 4
+        },
+        {
+          "text_id": 33,
+          "text_preview": "Food quality was average, could improve.",
+          "sentiment_scores": {
+            "vader_compound": 0.4404,
+            "textblob_polarity": -0.15,
+            "textblob_subjectivity": 0.39999999999999997,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.13116
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.13116
+          },
+          "aspects": [
+            "quality"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.028137",
+          "rating": 2
+        },
+        {
+          "text_id": 34,
+          "text_preview": "Food quality was average, could improve.",
+          "sentiment_scores": {
+            "vader_compound": 0.4404,
+            "textblob_polarity": -0.15,
+            "textblob_subjectivity": 0.39999999999999997,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.13116
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.13116
+          },
+          "aspects": [
+            "quality"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.028137",
+          "rating": 2
+        },
+        {
+          "text_id": 35,
+          "text_preview": "Great service and very friendly staff!",
+          "sentiment_scores": {
+            "vader_compound": 0.8353,
+            "textblob_polarity": 0.7046875,
+            "textblob_subjectivity": 0.7,
+            "bert_score": 0,
+            "custom_adjustment": 0.13,
+            "compound": 0.55852625
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.55852625
+          },
+          "aspects": [
+            "service"
+          ],
+          "key_phrases": [
+            "Great service and very friendly staff!"
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.029113",
+          "rating": 1
+        },
+        {
+          "text_id": 36,
+          "text_preview": "Food quality was average, could improve.",
+          "sentiment_scores": {
+            "vader_compound": 0.4404,
+            "textblob_polarity": -0.15,
+            "textblob_subjectivity": 0.39999999999999997,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.13116
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.13116
+          },
+          "aspects": [
+            "quality"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.029113",
+          "rating": 4
+        },
+        {
+          "text_id": 37,
+          "text_preview": "Fantastic! Five stars.",
+          "sentiment_scores": {
+            "vader_compound": 0.5983,
+            "textblob_polarity": 0.5,
+            "textblob_subjectivity": 0.9,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.38932
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.38932
+          },
+          "aspects": [],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.030090",
+          "rating": 5
+        },
+        {
+          "text_id": 38,
+          "text_preview": "Amazing experience! Will visit again.",
+          "sentiment_scores": {
+            "vader_compound": 0.6239,
+            "textblob_polarity": 0.7500000000000001,
+            "textblob_subjectivity": 0.9,
+            "bert_score": 0,
+            "custom_adjustment": 0.06999999999999999,
+            "compound": 0.48156000000000004
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.48156000000000004
+          },
+          "aspects": [],
+          "key_phrases": [
+            "Amazing experience!"
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.036491",
+          "rating": 3
+        },
+        {
+          "text_id": 39,
+          "text_preview": "Great service and very friendly staff!",
+          "sentiment_scores": {
+            "vader_compound": 0.8353,
+            "textblob_polarity": 0.7046875,
+            "textblob_subjectivity": 0.7,
+            "bert_score": 0,
+            "custom_adjustment": 0.13,
+            "compound": 0.55852625
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.55852625
+          },
+          "aspects": [
+            "service"
+          ],
+          "key_phrases": [
+            "Great service and very friendly staff!"
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.037467",
+          "rating": 4
+        },
+        {
+          "text_id": 40,
+          "text_preview": "Fantastic! Five stars.",
+          "sentiment_scores": {
+            "vader_compound": 0.5983,
+            "textblob_polarity": 0.5,
+            "textblob_subjectivity": 0.9,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.38932
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.38932
+          },
+          "aspects": [],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.038442",
+          "rating": 2
+        },
+        {
+          "text_id": 41,
+          "text_preview": "Amazing experience! Will visit again.",
+          "sentiment_scores": {
+            "vader_compound": 0.6239,
+            "textblob_polarity": 0.7500000000000001,
+            "textblob_subjectivity": 0.9,
+            "bert_score": 0,
+            "custom_adjustment": 0.06999999999999999,
+            "compound": 0.48156000000000004
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.48156000000000004
+          },
+          "aspects": [],
+          "key_phrases": [
+            "Amazing experience!"
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.038442",
+          "rating": 3
+        },
+        {
+          "text_id": 42,
+          "text_preview": "Food quality was average, could improve.",
+          "sentiment_scores": {
+            "vader_compound": 0.4404,
+            "textblob_polarity": -0.15,
+            "textblob_subjectivity": 0.39999999999999997,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.13116
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.13116
+          },
+          "aspects": [
+            "quality"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.039419",
+          "rating": 4
+        },
+        {
+          "text_id": 43,
+          "text_preview": "Loved the ambience and the quick service.",
+          "sentiment_scores": {
+            "vader_compound": 0.5994,
+            "textblob_polarity": 0.5166666666666666,
+            "textblob_subjectivity": 0.65,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.39476
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.39476
+          },
+          "aspects": [
+            "service",
+            "ambience"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.043324",
+          "rating": 1
+        },
+        {
+          "text_id": 44,
+          "text_preview": "Amazing experience! Will visit again.",
+          "sentiment_scores": {
+            "vader_compound": 0.6239,
+            "textblob_polarity": 0.7500000000000001,
+            "textblob_subjectivity": 0.9,
+            "bert_score": 0,
+            "custom_adjustment": 0.06999999999999999,
+            "compound": 0.48156000000000004
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.48156000000000004
+          },
+          "aspects": [],
+          "key_phrases": [
+            "Amazing experience!"
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.044306",
+          "rating": 1
+        },
+        {
+          "text_id": 45,
+          "text_preview": "Customer service was slow. Not satisfied.",
+          "sentiment_scores": {
+            "vader_compound": -0.3252,
+            "textblob_polarity": -0.275,
+            "textblob_subjectivity": 0.7,
+            "bert_score": 0,
+            "custom_adjustment": -0.04000000000000001,
+            "compound": -0.21658
+          },
+          "overall_sentiment": {
+            "category": "Negative",
+            "emoji": "\ud83d\ude1e",
+            "score": -0.21658
+          },
+          "aspects": [
+            "service"
+          ],
+          "key_phrases": [
+            "Customer service was slow."
+          ],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.048206",
+          "rating": 1
+        },
+        {
+          "text_id": 46,
+          "text_preview": "Price is a bit high but worth the quality.",
+          "sentiment_scores": {
+            "vader_compound": 0.3291,
+            "textblob_polarity": 0.22999999999999998,
+            "textblob_subjectivity": 0.32,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.20063999999999999
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.20063999999999999
+          },
+          "aspects": [
+            "quality",
+            "price"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.050180",
+          "rating": 3
+        },
+        {
+          "text_id": 47,
+          "text_preview": "Best shop in this area! Loved it.",
+          "sentiment_scores": {
+            "vader_compound": 0.8553,
+            "textblob_polarity": 0.85,
+            "textblob_subjectivity": 0.55,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.59712
+          },
+          "overall_sentiment": {
+            "category": "Very Positive",
+            "emoji": "\ud83d\ude0a",
+            "score": 0.59712
+          },
+          "aspects": [
+            "location"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.050180",
+          "rating": 5
+        },
+        {
+          "text_id": 48,
+          "text_preview": "Price is a bit high but worth the quality.",
+          "sentiment_scores": {
+            "vader_compound": 0.3291,
+            "textblob_polarity": 0.22999999999999998,
+            "textblob_subjectivity": 0.32,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.20063999999999999
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.20063999999999999
+          },
+          "aspects": [
+            "quality",
+            "price"
+          ],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.051137",
+          "rating": 3
+        },
+        {
+          "text_id": 49,
+          "text_preview": "Fantastic! Five stars.",
+          "sentiment_scores": {
+            "vader_compound": 0.5983,
+            "textblob_polarity": 0.5,
+            "textblob_subjectivity": 0.9,
+            "bert_score": 0,
+            "custom_adjustment": 0,
+            "compound": 0.38932
+          },
+          "overall_sentiment": {
+            "category": "Positive",
+            "emoji": "\ud83d\ude42",
+            "score": 0.38932
+          },
+          "aspects": [],
+          "key_phrases": [],
+          "source": "unknown",
+          "timestamp": "2025-12-17 11:25:06.052114",
+          "rating": 1
+        }
+      ]
+    }
+  }
+}

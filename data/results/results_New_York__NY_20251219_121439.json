@@ -1,0 +1,391 @@
+{
+  "location": "New York, NY",
+  "timestamp": "2025-12-19T12:14:39.723580",
+  "results": {
+    "trends": [
+      {
+        "product": "business",
+        "trend_score": 80.0,
+        "trend_category": "Very High",
+        "mention_count": 50,
+        "rating": 4.006,
+        "engagement": 0.0,
+        "source_diversity": 0.25
+      },
+      {
+        "product": "auto",
+        "trend_score": 45.1,
+        "trend_category": "Very High",
+        "mention_count": 1,
+        "rating": 0.0,
+        "engagement": 115.0,
+        "source_diversity": 0.25
+      },
+      {
+        "product": "beauty",
+        "trend_score": 44.96,
+        "trend_category": "High",
+        "mention_count": 2,
+        "rating": 0.0,
+        "engagement": 182.0,
+        "source_diversity": 0.25
+      },
+      {
+        "product": "services",
+        "trend_score": 38.93,
+        "trend_category": "Medium",
+        "mention_count": 1,
+        "rating": 0.0,
+        "engagement": 219.0,
+        "source_diversity": 0.25
+      },
+      {
+        "product": "food",
+        "trend_score": 36.03,
+        "trend_category": "Medium",
+        "mention_count": 1,
+        "rating": 0.0,
+        "engagement": 159.0,
+        "source_diversity": 0.25
+      },
+      {
+        "product": "coffee",
+        "trend_score": 30.2,
+        "trend_category": "Low",
+        "mention_count": 1,
+        "rating": 0.0,
+        "engagement": 112.0,
+        "source_diversity": 0.25
+      },
+      {
+        "product": "fitness",
+        "trend_score": 27.91,
+        "trend_category": "Low",
+        "mention_count": 1,
+        "rating": 0.0,
+        "engagement": 97.0,
+        "source_diversity": 0.25
+      }
+    ],
+    "prices": {
+      "business": {
+        "summary": {
+          "count": 6,
+          "mean": 342.0,
+          "median": 365.0,
+          "min": 130.0,
+          "max": 494.0,
+          "std": 159.6746692496966,
+          "q1": 226.5,
+          "q3": 479.5,
+          "iqr": 253.0,
+          "price_range": 364.0,
+          "price_variation": 46.68849978061304
+        },
+        "price_segments": {
+          "segments": [
+            {
+              "segment_id": 2,
+              "mean_price": 130.0,
+              "min_price": 130.0,
+              "max_price": 130.0,
+              "count": 1,
+              "businesses": [
+                "Business Store 1"
+              ],
+              "label": "Budget"
+            },
+            {
+              "segment_id": 1,
+              "mean_price": 237.0,
+              "min_price": 216.0,
+              "max_price": 258.0,
+              "count": 2,
+              "businesses": [
+                "Business Store 0",
+                "Business Store 5"
+              ],
+              "label": "Mid-Range"
+            },
+            {
+              "segment_id": 0,
+              "mean_price": 482.6666666666667,
+              "min_price": 472.0,
+              "max_price": 494.0,
+              "count": 3,
+              "businesses": [
+                "Business Store 2",
+                "Business Store 3",
+                "Business Store 4"
+              ],
+              "label": "Premium"
+            }
+          ],
+          "cluster_centers": [
+            482.66666666666663,
+            237.0,
+            130.0
+          ]
+        },
+        "competitor_analysis": {
+          "competitor_count": 6,
+          "source_comparison": {
+            "simulated": {
+              "count": 6,
+              "mean": 342.0,
+              "min": 130.0,
+              "max": 494.0
+            }
+          },
+          "rating_price_correlation": 0.18871834574152965,
+          "best_value": [
+            {
+              "business_name": "Business Store 1",
+              "price": 130,
+              "rating": 4.2,
+              "value_score": 0.03230769230769231
+            },
+            {
+              "business_name": "Business Store 0",
+              "price": 216,
+              "rating": 3.6,
+              "value_score": 0.016666666666666666
+            },
+            {
+              "business_name": "Business Store 5",
+              "price": 258,
+              "rating": 3.3,
+              "value_score": 0.012790697674418604
+            }
+          ],
+          "market_positioning": {
+            "average_market_price": 342.0,
+            "price_volatility": 145.76236368372554,
+            "coefficient_of_variation": 0.42620574176527937
+          }
+        },
+        "price_recommendations": [
+          {
+            "type": "price_positioning",
+            "title": "Consider Competitive Pricing",
+            "description": "Prices vary significantly ($130.00 - $494.00)",
+            "suggested_price_range": "$238.50 - $491.50",
+            "priority": "Medium"
+          }
+        ]
+      },
+      "auto": {
+        "summary": {
+          "count": 6,
+          "mean": 343.3333333333333,
+          "median": 332.5,
+          "min": 245.0,
+          "max": 440.0,
+          "std": 82.92566952799758,
+          "q1": 281.5,
+          "q3": 417.25,
+          "iqr": 135.75,
+          "price_range": 195.0,
+          "price_variation": 24.153107629513862
+        },
+        "price_segments": {
+          "segments": [
+            {
+              "segment_id": 1,
+              "mean_price": 273.0,
+              "min_price": 245.0,
+              "max_price": 298.0,
+              "count": 3,
+              "businesses": [
+                "Auto Store 1",
+                "Auto Store 2",
+                "Auto Store 4"
+              ],
+              "label": "Budget"
+            },
+            {
+              "segment_id": 0,
+              "mean_price": 367.0,
+              "min_price": 367.0,
+              "max_price": 367.0,
+              "count": 1,
+              "businesses": [
+                "Auto Store 5"
+              ],
+              "label": "Mid-Range"
+            },
+            {
+              "segment_id": 2,
+              "mean_price": 437.0,
+              "min_price": 434.0,
+              "max_price": 440.0,
+              "count": 2,
+              "businesses": [
+                "Auto Store 0",
+                "Auto Store 3"
+              ],
+              "label": "Premium"
+            }
+          ],
+          "cluster_centers": [
+            367.0,
+            273.0,
+            437.0
+          ]
+        },
+        "competitor_analysis": {
+          "competitor_count": 6,
+          "source_comparison": {
+            "simulated": {
+              "count": 6,
+              "mean": 343.3333333333333,
+              "min": 245.0,
+              "max": 440.0
+            }
+          },
+          "rating_price_correlation": 0.30158336306584405,
+          "best_value": [
+            {
+              "business_name": "Auto Store 2",
+              "price": 245,
+              "rating": 3.8,
+              "value_score": 0.015510204081632652
+            },
+            {
+              "business_name": "Auto Store 1",
+              "price": 298,
+              "rating": 4.3,
+              "value_score": 0.01442953020134228
+            },
+            {
+              "business_name": "Auto Store 4",
+              "price": 276,
+              "rating": 3.1,
+              "value_score": 0.011231884057971014
+            }
+          ],
+          "market_positioning": {
+            "average_market_price": 343.3333333333333,
+            "price_volatility": 75.70043299450509,
+            "coefficient_of_variation": 0.22048669804224785
+          }
+        },
+        "price_recommendations": [
+          {
+            "type": "price_positioning",
+            "title": "Market Has Stable Pricing",
+            "description": "Prices are relatively uniform. Focus on differentiation.",
+            "suggested_price_range": "$299.25 - $365.75",
+            "priority": "Low"
+          }
+        ]
+      },
+      "beauty": {
+        "summary": {
+          "count": 6,
+          "mean": 225.0,
+          "median": 179.0,
+          "min": 66.0,
+          "max": 450.0,
+          "std": 157.08214411574602,
+          "q1": 107.5,
+          "q3": 339.0,
+          "iqr": 231.5,
+          "price_range": 384.0,
+          "price_variation": 69.81428627366489
+        },
+        "price_segments": {
+          "segments": [
+            {
+              "segment_id": 0,
+              "mean_price": 100.0,
+              "min_price": 66.0,
+              "max_price": 136.0,
+              "count": 3,
+              "businesses": [
+                "Beauty Store 1",
+                "Beauty Store 2",
+                "Beauty Store 5"
+              ],
+              "label": "Budget"
+            },
+            {
+              "segment_id": 2,
+              "mean_price": 222.0,
+              "min_price": 222.0,
+              "max_price": 222.0,
+              "count": 1,
+              "businesses": [
+                "Beauty Store 0"
+              ],
+              "label": "Mid-Range"
+            },
+            {
+              "segment_id": 1,
+              "mean_price": 414.0,
+              "min_price": 378.0,
+              "max_price": 450.0,
+              "count": 2,
+              "businesses": [
+                "Beauty Store 3",
+                "Beauty Store 4"
+              ],
+              "label": "Premium"
+            }
+          ],
+          "cluster_centers": [
+            100.0,
+            414.0,
+            222.0
+          ]
+        },
+        "competitor_analysis": {
+          "competitor_count": 6,
+          "source_comparison": {
+            "simulated": {
+              "count": 6,
+              "mean": 225.0,
+              "min": 66.0,
+              "max": 450.0
+            }
+          },
+          "rating_price_correlation": -0.04638235647484025,
+          "best_value": [
+            {
+              "business_name": "Beauty Store 5",
+              "price": 66,
+              "rating": 3.0,
+              "value_score": 0.045454545454545456
+            },
+            {
+              "business_name": "Beauty Store 1",
+              "price": 98,
+              "rating": 4.2,
+              "value_score": 0.04285714285714286
+            },
+            {
+              "business_name": "Beauty Store 2",
+              "price": 136,
+              "rating": 3.7,
+              "value_score": 0.027205882352941177
+            }
+          ],
+          "market_positioning": {
+            "average_market_price": 225.0,
+            "price_volatility": 143.3957228557858,
+            "coefficient_of_variation": 0.6373143238034925
+          }
+        },
+        "price_recommendations": [
+          {
+            "type": "price_positioning",
+            "title": "Consider Competitive Pricing",
+            "description": "Prices vary significantly ($66.00 - $450.00)",
+            "suggested_price_range": "$63.25 - $294.75",
+            "priority": "Medium"
+          }
+        ]
+      }
+    }
+  }
+}
